@@ -1,0 +1,49 @@
+# ============================================================
+# .dockerignore — files excluded from the Docker build context
+# ============================================================
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Django development artefacts
+db.sqlite3
+*.sqlite3
+staticfiles/
+
+# Test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+*.xml
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# CI / DevOps
+Jenkinsfile
+docker-compose*.yml
+*.md
+
+# Secrets — never bake these into the image
+.env
+.env.*
+secrets/
