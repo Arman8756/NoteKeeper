@@ -1,8 +1,7 @@
 
 services:
   web:
-    build: .
-    image: note-keeper:latest
+    image: arman8756/note-keeper:latest
     container_name: note-keeper
     ports:
       - "8000:8000"
@@ -10,4 +9,3 @@ services:
       DEBUG: "False"
       ALLOWED_HOSTS: "localhost,127.0.0.1,0.0.0.0,16.179.218.77"
     restart: unless-stopped
-
